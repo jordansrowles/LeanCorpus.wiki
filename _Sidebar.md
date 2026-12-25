@@ -14,3 +14,7 @@
 - [Native C ABI](Spike-Native-C-ABI)
 - [C ABI generator](Spike-C-ABI-generator)
 - [Smaller indexes](Spike-Smaller-indexes)
+
+### About the project
+
+- [LeanCorpus vs. Windows](LeanCorpus-vs-Windows)

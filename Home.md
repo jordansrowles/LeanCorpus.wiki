@@ -21,4 +21,10 @@ Time-limited investigations, with what was measured and what was decided.
 | [C ABI generator](Spike-C-ABI-generator) | In progress: tried on two libraries |
 | [Smaller indexes](Spike-Smaller-indexes) | Done: built for 5.0 |
 
+## About the project
+
+| Page | What it covers |
+| --- | --- |
+| [LeanCorpus vs. Windows](LeanCorpus-vs-Windows) | What went wrong on Windows, what we changed, and what we learnt |
+
 Found a bug, or want something? [Open an issue](https://github.com/jordansrowles/LeanCorpus/issues).
