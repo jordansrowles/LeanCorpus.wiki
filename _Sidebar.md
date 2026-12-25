@@ -18,3 +18,4 @@
 ### About the project
 
 - [LeanCorpus vs. Windows](LeanCorpus-vs-Windows)
+- [Names and jargon](Names-and-Jargon)

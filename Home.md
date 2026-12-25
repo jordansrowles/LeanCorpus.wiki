@@ -26,5 +26,6 @@ Time-limited investigations, with what was measured and what was decided.
 | Page | What it covers |
 | --- | --- |
 | [LeanCorpus vs. Windows](LeanCorpus-vs-Windows) | What went wrong on Windows, what we changed, and what we learnt |
+| [Names and jargon](Names-and-Jargon) | Project names, file types, error codes and tool names, in plain words |
 
 Found a bug, or want something? [Open an issue](https://github.com/jordansrowles/LeanCorpus/issues).
