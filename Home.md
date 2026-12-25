@@ -15,5 +15,7 @@ Time-limited investigations, with what was measured and what was decided.
 | Spike | State |
 | --- | --- |
 | [Durability and filesystem behaviour](Spike-Durability-and-filesystem-behaviour) | Two parts done, the third not run yet |
+| [Runtime Async and async storage](Spike-Runtime-Async-and-async-storage) | Done: not worth turning on |
+| [Mutation testing with Stryker](Spike-Mutation-testing-with-Stryker) | Done: used on request |
 
 Found a bug, or want something? [Open an issue](https://github.com/jordansrowles/LeanCorpus/issues).
