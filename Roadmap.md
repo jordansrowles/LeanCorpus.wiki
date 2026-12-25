@@ -45,7 +45,7 @@ Not tied to a release number yet.
 
 5.0 is for changes that cannot go into a minor release.
 
-- **Index formats:** smaller postings and stored fields are done ([#146](https://github.com/jordansrowles/LeanCorpus/issues/146)). Any other format change should land in the same release, so an index only has to be migrated once.
+- **Index formats:** [smaller postings and less sorting data](Spike-Smaller-indexes) are done. Any other format change should land in the same release, so an index only has to be migrated once.
 - **Breaking changes:** remove what 4.x marked obsolete.
 - **Server 1.0:** the first release of LeanCorpus Server, including a [standard error contract](https://github.com/jordansrowles/LeanCorpus/issues/170).
 - **Structured identifiers:** [recognise UUIDs and similar values](https://github.com/jordansrowles/LeanCorpus/issues/136).

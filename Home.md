@@ -17,5 +17,8 @@ Time-limited investigations, with what was measured and what was decided.
 | [Durability and filesystem behaviour](Spike-Durability-and-filesystem-behaviour) | Two parts done, the third not run yet |
 | [Runtime Async and async storage](Spike-Runtime-Async-and-async-storage) | Done: not worth turning on |
 | [Mutation testing with Stryker](Spike-Mutation-testing-with-Stryker) | Done: used on request |
+| [Native C ABI](Spike-Native-C-ABI) | In progress: works on Linux |
+| [C ABI generator](Spike-C-ABI-generator) | In progress: tried on two libraries |
+| [Smaller indexes](Spike-Smaller-indexes) | Done: built for 5.0 |
 
 Found a bug, or want something? [Open an issue](https://github.com/jordansrowles/LeanCorpus/issues).

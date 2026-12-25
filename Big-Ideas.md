@@ -31,7 +31,7 @@ Things LeanCorpus could do. Nothing here is a commitment. Planned work is on the
 | Health checks and OpenTelemetry packages | Undecided |
 | `.Extraction.Mime`: index mailboxes, `.eml` and `.mbox` files | Undecided |
 | [F# library](https://github.com/jordansrowles/LeanCorpus/issues/130) | Undecided |
-| [Native C ABI](https://github.com/jordansrowles/LeanCorpus/issues/210) | Being investigated |
+| Native C ABI | [Being investigated](Spike-Native-C-ABI) |
 
 ## .NET 11
 
